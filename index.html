@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Bookspace — A Private Library</title>
+  <meta name="description" content="A quiet private library. Read books by the author — no login required." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient particles -->
+  <div class="dust-container" id="dustContainer"></div>
+
+  <!-- Header -->
+  <header class="library-header">
+    <div class="header-inner">
+      <div class="library-crest">
+        <span class="crest-icon">📚</span>
+      </div>
+      <div class="header-text">
+        <h1 class="library-name" id="libraryName">The Bookspace</h1>
+        <p class="library-tagline" id="libraryTagline">A quiet corner of the world, for readers.</p>
+      </div>
+    </div>
+    <div class="header-divider">
+      <span class="divider-ornament">❧</span>
+    </div>
+  </header>
+
+  <!-- Hero section -->
+  <section class="library-intro">
+    <div class="intro-inner">
+      <p class="intro-text">
+        Welcome, dear reader. Pull up a chair by the fire and lose yourself in these pages.
+        Every book here is written with care and offered freely — no keys required.
+      </p>
+    </div>
+  </section>
+
+  <!-- Bookshelf -->
+  <main class="bookshelf-section">
+    <div class="section-heading">
+      <span class="section-rule"></span>
+      <h2 class="section-title">The Collection</h2>
+      <span class="section-rule"></span>
+    </div>
+
+    <div class="bookshelf" id="bookshelf">
+      <!-- Books injected by JS -->
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="library-footer">
+    <div class="footer-ornament">⸻ ✦ ⸻</div>
+    <p class="footer-text" id="footerAuthor">Written &amp; Published by the Author</p>
+    <p class="footer-sub">All rights reserved · No login · No barriers · Just stories</p>
+  </footer>
+
+  <script src="books.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

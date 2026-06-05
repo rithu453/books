@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reading — The Bookspace</title>
+  <meta name="description" content="Read a book from The Bookspace library." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="reader.css" />
+</head>
+<body class="reader-body">
+
+  <!-- Ambient dust -->
+  <div class="dust-container" id="dustContainer"></div>
+
+  <!-- Reader top bar -->
+  <nav class="reader-nav" id="readerNav">
+    <a href="index.html" class="back-btn" id="backBtn">
+      <span class="back-arrow">←</span>
+      <span class="back-label">Library</span>
+    </a>
+    <div class="reader-nav-title" id="navBookTitle">Loading…</div>
+    <div class="reader-controls">
+      <!-- intentionally minimal — no font/theme controls needed for iframe view -->
+    </div>
+  </nav>
+
+  <!-- Main reader layout -->
+  <div class="reader-layout">
+
+    <!-- Sidebar: Table of Contents -->
+    <aside class="reader-sidebar" id="readerSidebar">
+      <button class="sidebar-toggle" id="sidebarToggle" title="Toggle contents">☰</button>
+      <div class="sidebar-inner" id="sidebarInner">
+        <div class="sidebar-book-info">
+          <div class="sidebar-cover" id="sidebarCover"></div>
+          <div class="sidebar-meta">
+            <p class="sidebar-book-title" id="sidebarBookTitle">–</p>
+            <p class="sidebar-book-author" id="sidebarBookAuthor">–</p>
+          </div>
+        </div>
+        <div class="sidebar-divider"></div>
+        <p class="sidebar-label">Table of Contents</p>
+        <ul class="toc-list" id="tocList"></ul>
+      </div>
+    </aside>
+
+    <!-- Document viewer pane -->
+    <main class="reader-main" id="readerMain">
+
+      <!-- The iframe / placeholder renders here -->
+      <div class="chapter-viewer" id="chapterViewer">
+        <div class="s3-loading">
+          <span class="loading-quill">🪶</span>
+          <p>Opening document…</p>
+        </div>
+      </div>
+
+      <!-- Prev / Next chapter navigation -->
+      <div class="chapter-nav" id="chapterNav">
+        <button class="chapter-nav-btn" id="prevBtn" disabled>← Previous</button>
+        <span class="chapter-nav-sep">·</span>
+        <button class="chapter-nav-btn" id="nextBtn" disabled>Next →</button>
+      </div>
+
+    </main>
+
+  </div>
+
+  <script src="books.js"></script>
+  <script src="reader.js"></script>
+</body>
+</html>
